@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" rx="24" fill="#4f121d"/>
+  <circle cx="120" cy="124" r="92" fill="#6e1d2b"/>
+  <!-- Stars -->
+  <path d="M44 50l3 7 7 1-5 5 1 7-6-3.5L38 70l1-7-5-5 7-1 3-7z" fill="#ecd078"/>
+  <path d="M196 58l2.5 5.5 6 .8-4.2 4.2 1 6-5.3-3-5.3 3 1-6-4.2-4.2 6-.8 2.5-5.5z" fill="#ecd078"/>
+  <!-- Dachshund Body -->
+  <ellipse cx="120" cy="176" rx="42" ry="34" fill="#3a2824"/>
+  <ellipse cx="120" cy="178" rx="24" ry="26" fill="#d98c4a"/>
+  <!-- Pink Bowtie -->
+  <path d="M120 154l-16-8v16l16-8zm0 0l16-8v16l-16-8z" fill="#e88d9d" stroke="#fdf7ef" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="120" cy="154" r="4" fill="#f4c2c2"/>
+  <!-- Long Floppy Ears -->
+  <ellipse cx="75" cy="118" rx="16" ry="30" transform="rotate(10 75 118)" fill="#2a1b18" stroke="#18100e" stroke-width="2.5"/>
+  <ellipse cx="165" cy="118" rx="16" ry="30" transform="rotate(-10 165 118)" fill="#2a1b18" stroke="#18100e" stroke-width="2.5"/>
+  <!-- Head -->
+  <circle cx="120" cy="110" r="40" fill="#3a2824"/>
+  <!-- Tan eyebrows & muzzle -->
+  <ellipse cx="102" cy="95" rx="6" ry="3.5" fill="#d98c4a"/>
+  <ellipse cx="138" cy="95" rx="6" ry="3.5" fill="#d98c4a"/>
+  <ellipse cx="120" cy="124" rx="24" ry="17" fill="#d98c4a"/>
+  <!-- Santa Hat -->
+  <path d="M84 78c8-32 44-44 70-28-8 10-12 20-12 28H84z" fill="#b8293d" stroke="#ecd078" stroke-width="2"/>
+  <circle cx="160" cy="52" r="9" fill="#fdf7ef"/>
+  <rect x="80" y="72" width="68" height="14" rx="7" fill="#fdf7ef"/>
+  <!-- Shiny Eyes -->
+  <circle cx="102" cy="107" r="5.5" fill="#18100e"/>
+  <circle cx="138" cy="107" r="5.5" fill="#18100e"/>
+  <circle cx="103.5" cy="105" r="1.8" fill="#fff"/>
+  <circle cx="139.5" cy="105" r="1.8" fill="#fff"/>
+  <!-- Nose & Smile -->
+  <ellipse cx="120" cy="118" rx="7.5" ry="5.5" fill="#18100e"/>
+  <path d="M111 129c3 3 6 3 9 0 3 3 6 3 9 0" stroke="#3a2824" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+</svg>

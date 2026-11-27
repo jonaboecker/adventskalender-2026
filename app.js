@@ -812,7 +812,7 @@
         </div>
 
         <div class="card puzzle-card" id="puzzle-card">
-          <span class="puzzle-type-badge">${escapeHtml(getPuzzleTypeLabel(door.type))}</span>
+          <span class="puzzle-type-badge">${escapeHtml(door.badgeLabel || getPuzzleTypeLabel(door.type))}</span>
           <div id="puzzle-body"></div>
           <div class="feedback-bubble" id="wrong-feedback" hidden role="alert"></div>
         </div>
@@ -1275,7 +1275,7 @@
               ${SVG.memoryBack}
             </div>
             <div class="memory-face memory-face--front">
-              <img class="memory-photo" src="${escapeHtml(card.imagePath)}" alt="Katzenmotiv">
+              <img class="memory-photo" src="${escapeHtml(card.imagePath)}" alt="Memory-Motiv">
             </div>
           </div>
         </button>

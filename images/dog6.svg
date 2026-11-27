@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" rx="24" fill="#1e3628"/>
+  <circle cx="120" cy="120" r="95" fill="#294836"/>
+  <!-- Mini Christmas Tree -->
+  <path d="M174 52l-26 38h52l-26-38z" fill="#1b5e3f" stroke="#d4af37" stroke-width="1.5"/>
+  <path d="M174 74l-32 46h64l-32-46z" fill="#1f6d49" stroke="#d4af37" stroke-width="1.5"/>
+  <path d="M174 102l-38 54h76l-38-54z" fill="#247d54" stroke="#d4af37" stroke-width="1.5"/>
+  <rect x="167" y="156" width="14" height="18" rx="2" fill="#6b442b"/>
+  <!-- Tree star & ornaments -->
+  <path d="M174 42l2.5 5 5.5.8-4 3.8 1 5.4-5-2.8-5 2.8 1-5.4-4-3.8 5.5-.8 2.5-5z" fill="#ecd078"/>
+  <circle cx="164" cy="116" r="4" fill="#e88d9d"/>
+  <circle cx="186" cy="136" r="4" fill="#ecd078"/>
+  <circle cx="158" cy="142" r="4" fill="#f4c2c2"/>
+  <!-- Cozy Pink Rug -->
+  <ellipse cx="105" cy="182" rx="68" ry="20" fill="#872637" stroke="#ecd078" stroke-width="2"/>
+  <!-- Sleeping Pug Puppy -->
+  <ellipse cx="102" cy="164" rx="42" ry="25" fill="#e8d0b3" stroke="#9e8264" stroke-width="2.5"/>
+  <!-- Curled Pug Tail -->
+  <path d="M138 158c10-6 14 8 4 12" stroke="#9e8264" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- Pug Head & Dark Floppy Ears -->
+  <ellipse cx="62" cy="146" rx="9" ry="15" transform="rotate(20 62 146)" fill="#4a3933"/>
+  <ellipse cx="106" cy="146" rx="9" ry="15" transform="rotate(-20 106 146)" fill="#4a3933"/>
+  <circle cx="84" cy="152" r="25" fill="#e8d0b3" stroke="#9e8264" stroke-width="2.5"/>
+  <!-- Dark Pug Mask -->
+  <ellipse cx="84" cy="158" rx="15" ry="11" fill="#4a3933"/>
+  <!-- Closed happy sleeping eyes -->
+  <path d="M71 149c3 3 6 3 9 0M88 149c3 3 6 3 9 0" stroke="#2b1d1d" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <ellipse cx="84" cy="156" rx="5" ry="3.5" fill="#1c1412"/>
+  <path d="M81 163c2 2 4 2 6 0" stroke="#e88d9d" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- Floating Zzz -->
+  <text x="54" y="106" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#f4c2c2">z</text>
+  <text x="68" y="92" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#ecd078">Z</text>
+</svg>

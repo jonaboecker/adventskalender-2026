@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" rx="24" fill="#234836"/>
+  <circle cx="120" cy="120" r="95" fill="#2d5b44"/>
+  <!-- Ornament hanging string -->
+  <line x1="176" y1="0" x2="176" y2="82" stroke="#ecd078" stroke-width="3"/>
+  <!-- Shiny Pink & Gold Bauble -->
+  <rect x="169" y="80" width="14" height="8" rx="2" fill="#d4af37"/>
+  <circle cx="176" cy="112" r="24" fill="#e88d9d" stroke="#fdf7ef" stroke-width="2.5"/>
+  <path d="M154 112h44" stroke="#ecd078" stroke-width="5"/>
+  <circle cx="167" cy="102" r="4.5" fill="#fff" opacity="0.5"/>
+  <!-- Fluffy White Samoyed Puppy -->
+  <ellipse cx="96" cy="166" rx="46" ry="38" fill="#fdf7ef" stroke="#d9c6b4" stroke-width="2.5"/>
+  <!-- Playful Paw -->
+  <path d="M126 150c12-12 24-18 30-14 6 4 0 16-14 26" fill="#fdf7ef" stroke="#d9c6b4" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Fluffy Ears -->
+  <path d="M62 96L58 60l26 18" fill="#fdf7ef" stroke="#d9c6b4" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M65 92l-2-20 14 10" fill="#f4c2c2"/>
+  <path d="M130 96l4-36-26 18" fill="#fdf7ef" stroke="#d9c6b4" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M127 92l2-20-14 10" fill="#f4c2c2"/>
+  <!-- Fluffy Head -->
+  <circle cx="96" cy="108" r="38" fill="#fdf7ef" stroke="#d9c6b4" stroke-width="2.5"/>
+  <!-- Dark sparkling puppy eyes -->
+  <circle cx="82" cy="103" r="5" fill="#2b1d1d"/>
+  <circle cx="110" cy="103" r="5" fill="#2b1d1d"/>
+  <circle cx="83.5" cy="101" r="1.7" fill="#fff"/>
+  <circle cx="111.5" cy="101" r="1.7" fill="#fff"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="73" cy="112" rx="5.5" ry="3" fill="#f4c2c2"/>
+  <ellipse cx="119" cy="112" rx="5.5" ry="3" fill="#f4c2c2"/>
+  <!-- Puppy nose & Samoyed smile -->
+  <ellipse cx="96" cy="114" rx="6.5" ry="4.8" fill="#2b1d1d"/>
+  <path d="M87 123c3 4 6 4 9 0 3 4 6 4 9 0" stroke="#7d6464" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <path d="M92 125c0 6 8 6 8 0" fill="#e88d9d"/>
+</svg>

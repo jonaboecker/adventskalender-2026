@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" rx="24" fill="#3b2633"/>
+  <circle cx="120" cy="120" r="94" fill="#503245"/>
+  <!-- Snowflakes -->
+  <path d="M46 42v16M38 50h16M40 44l12 12M52 44L40 56" stroke="#fdf7ef" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <path d="M192 52v14M185 59h14" stroke="#f4c2c2" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <!-- Beagle Puppy Body -->
+  <ellipse cx="120" cy="172" rx="46" ry="38" fill="#fdf7ef" stroke="#b59e8c" stroke-width="2.5"/>
+  <!-- Floppy Brown Ears -->
+  <ellipse cx="75" cy="112" rx="16" ry="30" transform="rotate(14 75 112)" fill="#9c5b34" stroke="#69391d" stroke-width="2.5"/>
+  <ellipse cx="165" cy="112" rx="16" ry="30" transform="rotate(-14 165 112)" fill="#9c5b34" stroke="#69391d" stroke-width="2.5"/>
+  <!-- Head -->
+  <circle cx="120" cy="106" r="39" fill="#d99254" stroke="#69391d" stroke-width="2.5"/>
+  <!-- White Beagle Blaze & Muzzle -->
+  <path d="M120 69c-6 18-10 26-24 34-12 8-12 34 24 34s36-26 24-34c-14-8-18-16-24-34z" fill="#fdf7ef"/>
+  <!-- Warm dark eyes -->
+  <circle cx="101" cy="100" r="5" fill="#2b1d1d"/>
+  <circle cx="139" cy="100" r="5" fill="#2b1d1d"/>
+  <circle cx="102.5" cy="98.5" r="1.7" fill="#fff"/>
+  <circle cx="140.5" cy="98.5" r="1.7" fill="#fff"/>
+  <!-- Nose & Smile -->
+  <ellipse cx="120" cy="113" rx="7" ry="5" fill="#2b1d1d"/>
+  <path d="M111 122c3 3 6 3 9 0 3 3 6 3 9 0" stroke="#5c4344" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- Soft Pink Winter Scarf -->
+  <path d="M76 138c14 14 74 14 88 0 4 10 2 20-8 23-20 6-52 6-72 0-10-3-12-13-8-23z" fill="#e88d9d" stroke="#872637" stroke-width="2.5"/>
+  <path d="M134 152l14 34-18 5-12-36z" fill="#f4c2c2" stroke="#872637" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M90 148c18 6 42 6 60 0" stroke="#fdf7ef" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+</svg>

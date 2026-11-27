@@ -570,12 +570,18 @@ body {
 }
 
 .door-tile--opened .door-number {
-  font-size: 1.15rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  padding: 4px 10px;
+  font-family: var(--font-sans);
+  font-size: 1.02rem;
   font-weight: 700;
+  font-variant-numeric: tabular-nums;
   line-height: 1;
   color: var(--gold-bright);
   background: rgba(11, 29, 20, 0.6);
-  padding: 2px 8px;
   border-radius: 999px;
   border: 1px solid rgba(236, 208, 120, 0.4);
 }

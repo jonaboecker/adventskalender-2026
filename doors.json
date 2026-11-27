@@ -3,12 +3,28 @@
   "defaultGreeting": "Schön, dass du da bist, mein Lieblingsmensch! Schnapp dir etwas Warmes zu trinken und such das passende Türchen.",
   "dailyGreetings": {
     "2026-12-01": "Endlich Dezember! 🎄 Heute öffnet sich das allererste Türchen – ganz viel Spaß beim Rätseln und Schnurren.",
-    "2026-12-02": "Tag 2 im Winterwunderland! 🐾 Heute musst du ganz genau hinsehen – ein kleines Katzenrätsel wartet auf dich.",
+    "2026-12-02": "Tag 2 im Winterwunderland! 🐾 Heute musst du ganz genau hinsehen – das ich sowas überhaupt haben darf.",
     "2026-12-03": "Draußen kalt, drinnen gemütlich! ☕ Überleg gut bei Türchen 3 – bei falscher Wahl schmollt die Katze kurz.",
     "2026-12-04": "Schon der 4. Dezember! 🐱 Heute ist dein Bauchgefühl gefragt – schieb den Katzenkopf an die richtige Stelle.",
-    "2026-12-05": "Freitagsvorfreude vor Nikolaus! 📸 Heute gibt es eine kleine Real-Life-Mission nur für dich.",
-    "2026-12-06": "Happy Nikolaus! 🎅🐾 Heute wartet ein besonderes Katzen-Memory mit zweistufigem Geheimcode auf dich!",
+    "2026-12-05": "Wochenend-Stimmung vor Nikolaus! 📸 Heute gibt es eine kleine Real-Life-Mission nur für dich.",
+    "2026-12-06": "Happy Nikolaus & 2. Advent! 🎅🐾 Heute wartet ein besonderes Katzen-Memory mit zweistufigem Geheimcode auf dich!",
+    "2026-12-07": "Start in die neue Woche! 🐾 Erstmal tief durchatmen, strecken wie ein Kätzchen und Türchen 7 knacken.",
+    "2026-12-08": "Schon eine ganze Woche Dezember! ✨ Mach dir einen warmen Tee und schau, was hinter Türchen 8 steckt.",
+    "2026-12-09": "Bergfest der Woche! 🐱 Zeit für eine kleine Kuschel- und Rätselpause – viel Spaß mit Türchen Nummer 9!",
+    "2026-12-10": "Zweistellig! 🎉 Heute wartet schon das zehnte Türchen auf dich – deine Samtpfoten-Spürnase ist gefragt.",
+    "2026-12-11": "Endlich Freitag! ❄️ Lass den Alltag hinter dir, kuschel dich ein und schnapp dir die Lösung für Tag 11.",
     "2026-12-12": "Halbzeit bis Heiligabend! ✨ Mach’s dir gemütlich und schnapp dir dein heutiges Rätsel.",
+    "2026-12-13": "Schönen 3. Advent! 🕯️🕯️🕯️ Drei Kerzen brennen schon – mach’s dir gemütlich und öffne dein Sonntags-Türchen.",
+    "2026-12-14": "Neuer Montag, neues Glück! 🐾 Ein kleiner Rätsel-Snack für zwischendurch versüßt dir heute den Tag.",
+    "2026-12-15": "Nur noch 9 Tage bis Weihnachten! 🎄 Zeit, deine detektivischen Katzenaugen für Türchen 15 zu schärfen.",
+    "2026-12-16": "Winterzauber zur Wochenmitte! ❄️✨ Hinter Türchen 16 versteckt sich heute wieder eine kleine Überraschung.",
+    "2026-12-17": "Schon die 17! 🐱 Du meisterst das bisher großartig – mal sehen, wie schnell du das heutige Rätsel löst.",
+    "2026-12-18": "Wochenend-Modus an! 💖 Schnapp dir eine warme Decke, schnurr eine Runde und knacke Türchen Nummer 18.",
+    "2026-12-19": "Gemütlicher Samstag! ☕🐾 Perfektes Wetter, um mit Köpfchen und Charme das 19. Päckchen aufzuspüren.",
+    "2026-12-20": "Happy 4. Advent! 🕯️✨ Alle vier Kerzen leuchten – nur noch viermal schlafen, bis das Christkind kommt!",
+    "2026-12-21": "Offizieller Winteranfang! ⛄❄️ Ab heute werden die Tage wieder länger – erstmal wartet aber Türchen 21.",
+    "2026-12-22": "Der Endspurt läuft! 🎁 Noch zweimal schlafen – heute darfst du schon mal dein 22. Päckchen freirätseln.",
+    "2026-12-23": "Morgen ist es soweit! 🌟 Heute gibt es die Generalprobe für Heiligabend – viel Spaß mit Türchen 23!",
     "2026-12-24": "Heiligabend! 🎁✨ Alles Liebe zu Weihnachten – heute wartet das 24. und letzte Türchen auf dich!"
   },
   "wrongAnswerMessages": [
@@ -27,28 +43,26 @@
     {
       "day": 1,
       "type": "text",
-      "question": "Welches Heißgetränk darf an einem gemütlichen Wintermorgen (fast) nie fehlen? ☕✨\n(Tipp: Macht wach und riecht himmlisch)",
+      "question": "Für den Anfang was ganz leichtes, unerfahren wie du bist.\nAn unser erstes Date kannst du dich erinnern?\nEin Heißgetränk schlürfen wir doch welch eines es gewesen war? ☕✨\n",
       "acceptedAnswers": [
-        "Kaffee",
-        "Ein Kaffee",
-        "Cappuccino",
-        "Espresso"
+        "Heiße Schokolade",
+        "Kaba",
+        "Kakao"
       ],
-      "solutionText": "Päckchen Nr. 1 wartet im Schrank ganz oben! 🎁\n(Oder Code für dein erstes Schloss: 1201)"
+      "solutionText": "Päckchen 1 es wartet schon ganz rot mit Grinch jetzt Schüttle dran nein ist da etwa Flüssigkeit? 🎁"
     },
     {
       "day": 2,
       "type": "image",
-      "imagePath": "images/tag2-zoom.svg",
-      "question": "Ganz genau hinschauen! Was hat sich hier im super-nahen Winter-Zoom versteckt? 🔍🐾",
+      "imagePath": "images/thailand_pizza.jpg",
+      "question": "Wo waren wir auf diesem Bild? 🔍",
       "acceptedAnswers": [
-        "Katze",
-        "Katzennase",
-        "Schnurrhaare",
-        "Kater",
-        "Samtpfote"
+        "Thailand",
+        "Bangkok",
+        "Hotelrestaurant",
+        "Luxushotel"
       ],
-      "solutionText": "Richtig erkannt! Dein Päckchen liegt heute versteckt beim Lieblingsschal. 🧣🎁"
+      "solutionText": "Dein Lieblingskörperteil an mir? \uD83D\uDC40🎁"
     },
     {
       "day": 3,
@@ -61,28 +75,28 @@
         "Katzen schlafen nie, sie planen nur!"
       ],
       "correctIndex": 1,
-      "solutionText": "Genau! 12 bis 16 Stunden sind reine Profi-Qualität. Dein Päckchen trägt heute ein rosa Schleifchen! 🎀"
+      "solutionText": "Genau! 12 bis 16 Stunden sind reine Profi-Qualität.\nIch weiß, du willst dein Geschenk, wann war nochmal unser Jahrestag? 🎀"
     },
     {
       "day": 4,
       "type": "slider",
-      "question": "Was schätzt du: Wie hoch kann eine Katze aus dem Stand ungefähr springen (in cm)? 🐾📏",
-      "min": 50,
-      "max": 300,
-      "step": 10,
-      "unit": "cm",
-      "targetValue": 180,
-      "tolerance": 30,
-      "solutionText": "Volltreffer (ca. 150–210 cm)! Dein heutiger Päckchen-Code lautet: 4815 🔐"
+      "question": "Wie viele Runden sind wir an unserem ersten Date um den Stadtsee glofe? 🐾\uD83C\uDF0A",
+      "min": 2,
+      "max": 80,
+      "step": 1,
+      "unit": "Runden",
+      "targetValue": 10,
+      "tolerance": 6,
+      "solutionText": "Hab auch nicht mitgezählt aber wirst schon richtig getippt haben: Dein Handycode? 🔐"
     },
     {
       "day": 5,
       "type": "challenge",
-      "question": "Real-Life-Challenge! 📸☕\nSchick mir ein gemütliches Selfie mit deiner Lieblingstasse (oder einer Mieze) – danach verrate ich dir das geheime Codewort!\n(Demo-Codewort: SCHNURRHAAR)",
+      "question": "Real-Life-Challenge! 📸☕\nSchick mir ein aktuelles Selfie mit dir und einer Katze oder einem Hund (Samstagsspaziergang!) – danach verrate ich dir das geheime Codewort!",
       "acceptedAnswers": [
         "SCHNURRHAAR"
       ],
-      "solutionText": "Mission erfüllt! Dein Päckchen Nr. 5 versteckt sich heute unter dem Sofakissen. 🛋️🎁"
+      "solutionText": "Mission erfüllt! Das Codewort steht auch auf deinem Päckchen. 🛋️🎁"
     },
     {
       "day": 6,
@@ -123,82 +137,113 @@
       "acceptedAnswers": [
         "741290"
       ],
-      "solutionText": "Nikolaus-Code geknackt! 🎅🎁 Schau in deinen geputzten Winterstiefel – dort wartet Päckchen Nr. 6!"
+      "solutionText": "Der hat nicht ersthaft dein Geschenk in Papier eingeknüllt? 🎅🎁"
     },
     {
       "day": 7,
       "type": "text",
-      "question": "[Vorlage Tag 7] 🎶 Songtext-Lücke oder Insider-Frage hier eintragen.\n(Beispiel-Antwort: Winter)",
+      "question": "Von wem war das nochmal? 🎶\nWir könnten auf die Erde seh'n\nAuf grüne Wälder, blaue Seen\nDen ganzen Tag die Sterne zähl'n\nUnd über dunkle Wolken schweben\nWir könnten dort viel höher spring'n\nWir könnten dort viel lauter sing'n\nAls unten, hier auf Erden",
       "acceptedAnswers": [
-        "Winter"
+        "Mars",
+        "Georg Stengel",
+        "Georg",
+        "Stengel",
+        "zum Mars fliegen"
       ],
-      "solutionText": "[Vorlage Lösung Tag 7] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+      "solutionText": "Roter Planet, siebtes Geschenk"
     },
     {
       "day": 8,
       "type": "multiple_choice",
-      "question": "[Vorlage Tag 8] Multiple-Choice-Frage hier eintragen?",
+      "question": "Ganz einfache Frage:\nWer liebt wen mehr?",
       "options": [
-        "Antwortmöglichkeit A",
-        "Richtige Antwort B",
-        "Antwortmöglichkeit C"
+        "Jona liebt Anna mehr",
+        "Anna liebt Jona mehr"
       ],
-      "correctIndex": 1,
-      "solutionText": "[Vorlage Lösung Tag 8] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+      "correctIndex": 0,
+      "solutionText": "Es ist Pink! Mit Schmetterlingen."
     },
     {
       "day": 9,
       "type": "slider",
-      "question": "[Vorlage Tag 9] Schätzfrage hier eintragen (Zielwert: 25, Toleranz: 5)?",
-      "min": 0,
-      "max": 50,
-      "step": 1,
-      "unit": "Minuten",
-      "targetValue": 25,
-      "tolerance": 5,
-      "solutionText": "[Vorlage Lösung Tag 9] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+      "question": "Was schätzt du: Wie hoch kann eine Katze aus dem Stand ungefähr springen (in cm  und ohne Google)? 🐾📏",
+      "min": 20,
+      "max": 350,
+      "step": 10,
+      "unit": "cm",
+      "targetValue": 180,
+      "tolerance": 30,
+      "solutionText": "Volltreffer (ca. 150–210 cm)! Dein heutiger Päckchen-Code mein Geburtstag 🔐"
     },
     {
       "day": 10,
       "type": "image",
-      "imagePath": "images/vorlage-bild.svg",
-      "question": "[Vorlage Tag 10] Eigenes Foto in images/ ablegen, Pfad anpassen & Frage stellen.\n(Beispiel-Antwort: Katze)",
+      "imagePath": "images/sleep.jpg",
+      "question": "Nanu, was macht sie denn da?",
       "acceptedAnswers": [
-        "Katze"
+        "Schlafen"
       ],
-      "solutionText": "[Vorlage Lösung Tag 10] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+      "solutionText": "Geburtstag? Und dann gleich zwei am selben Tag?"
     },
     {
       "day": 11,
       "type": "challenge",
-      "question": "[Vorlage Tag 11] Kleine Real-Life-Aufgabe hier eintragen.\n(Beispiel-Codewort: MIAU11)",
+      "question": "Real-Life-Challenge! ✍☕\nSchreibe mir ein Gedicht, mindestens 8 Zeilen.\nNatürlich ohne KI!",
       "acceptedAnswers": [
         "MIAU11"
       ],
-      "solutionText": "[Vorlage Lösung Tag 11] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+      "solutionText": "Dein Lieblingstier?."
     },
     {
       "day": 12,
       "type": "text",
-      "question": "[Vorlage Tag 12] Emoji-Rätsel Beispiel: 🐱 + 🎄 = ?\n(Beispiel-Antwort: Weihnachtskatze)",
+      "question": "Emoji-Rätsel: 🎄 + \uD83D\uDC31 +  = ?",
       "acceptedAnswers": [
-        "Weihnachtskatze",
-        "Katze"
+        "Weihnachtskatze"
       ],
-      "solutionText": "[Vorlage Lösung Tag 12] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+      "solutionText": "Na was riecht denn hier so gut?"
     },
     {
       "day": 13,
-      "type": "multiple_choice",
-      "question": "[Vorlage Tag 13] Multiple-Choice-Frage mit bis zu 6 Optionen möglich?",
-      "options": [
-        "Option 1",
-        "Option 2",
-        "Richtige Option 3",
-        "Option 4"
+      "type": "memory",
+      "badgeLabel": "Hunde-Memory",
+      "question": "Wuff-Wuff-Memory! 🐶🐾\nHeute gibt es statt Katzen mal 6 süße Hunde-Pärchen zu finden. Danach enthüllen die Karten deinen 6-stelligen Geheimcode!",
+      "pairs": [
+        {
+          "imagePath": "images/dog1.svg",
+          "positionLabel": "Stelle 1",
+          "valueLabel": "3"
+        },
+        {
+          "imagePath": "images/dog2.svg",
+          "positionLabel": "Stelle 2",
+          "valueLabel": "8"
+        },
+        {
+          "imagePath": "images/dog3.svg",
+          "positionLabel": "Stelle 3",
+          "valueLabel": "5"
+        },
+        {
+          "imagePath": "images/dog4.svg",
+          "positionLabel": "Stelle 4",
+          "valueLabel": "1"
+        },
+        {
+          "imagePath": "images/dog5.svg",
+          "positionLabel": "Stelle 5",
+          "valueLabel": "9"
+        },
+        {
+          "imagePath": "images/dog6.svg",
+          "positionLabel": "Stelle 6",
+          "valueLabel": "4"
+        }
       ],
-      "correctIndex": 2,
-      "solutionText": "[Vorlage Lösung Tag 13] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+      "acceptedAnswers": [
+        "385194"
+      ],
+      "solutionText": "Hat da Amazon was geliefert?"
     },
     {
       "day": 14,
@@ -225,11 +270,20 @@
     {
       "day": 16,
       "type": "text",
-      "question": "[Vorlage Tag 16] Insider-Frage hier eintragen.\n(Beispiel-Antwort: Kakao)",
+      "question": "Wie lautet dein Lieblings Kosename für mich?",
       "acceptedAnswers": [
-        "Kakao"
+        "Blödian",
+        "Blödpups",
+        "Blödfurz",
+        "Jona Sebastian Böcker",
+        "Schatz",
+        "Schatzi",
+        "Blödpups",
+        "Pupsi",
+        "Monsieur Gazelle",
+        "Süßpups"
       ],
-      "solutionText": "[Vorlage Lösung Tag 16] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+      "solutionText": "Fühl mal, ist da etwa was vom DM und eine Dose drin?.\nAchtung, es sind drei Sachen im Geschenk, nichts verlieren!"
     },
     {
       "day": 17,

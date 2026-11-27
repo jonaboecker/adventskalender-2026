@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" rx="24" fill="#173b2a"/>
+  <circle cx="120" cy="120" r="95" fill="#204e38"/>
+  <!-- Snowflakes -->
+  <circle cx="42" cy="48" r="3" fill="#fdf7ef" opacity="0.7"/>
+  <circle cx="195" cy="54" r="2.5" fill="#f4c2c2" opacity="0.8"/>
+  <circle cx="52" cy="180" r="2.5" fill="#ecd078" opacity="0.7"/>
+  <circle cx="192" cy="172" r="3" fill="#fdf7ef" opacity="0.7"/>
+  <!-- Golden Retriever Puppy inside Mug -->
+  <!-- Floppy Ears -->
+  <ellipse cx="76" cy="108" rx="14" ry="26" transform="rotate(14 76 108)" fill="#c98042" stroke="#7c461d" stroke-width="3"/>
+  <ellipse cx="164" cy="108" rx="14" ry="26" transform="rotate(-14 164 108)" fill="#c98042" stroke="#7c461d" stroke-width="3"/>
+  <!-- Head -->
+  <circle cx="120" cy="102" r="38" fill="#f0b673" stroke="#7c461d" stroke-width="3"/>
+  <!-- Soft Muzzle -->
+  <ellipse cx="120" cy="116" rx="20" ry="14" fill="#fae2c4"/>
+  <!-- Eyes & Eyebrows -->
+  <circle cx="104" cy="96" r="4.5" fill="#2b1d1d"/>
+  <circle cx="136" cy="96" r="4.5" fill="#2b1d1d"/>
+  <circle cx="105.5" cy="94.5" r="1.5" fill="#fff"/>
+  <circle cx="137.5" cy="94.5" r="1.5" fill="#fff"/>
+  <ellipse cx="93" cy="106" rx="5.5" ry="3.2" fill="#f4c2c2" opacity="0.8"/>
+  <ellipse cx="147" cy="106" rx="5.5" ry="3.2" fill="#f4c2c2" opacity="0.8"/>
+  <!-- Dog Nose & Tongue -->
+  <ellipse cx="120" cy="111" rx="7" ry="5" fill="#3a231c"/>
+  <ellipse cx="118" cy="109.5" rx="2" ry="1.2" fill="#825a4e"/>
+  <path d="M115 121c0 7 10 7 10 0" fill="#e88d9d" stroke="#7c461d" stroke-width="1.8"/>
+  <path d="M111 118c3 3 6 3 9 0 3 3 6 3 9 0" stroke="#5c3620" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- Mug Handle -->
+  <path d="M174 140c22 0 24 38 0 38" stroke="#fdf7ef" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M174 140c22 0 24 38 0 38" stroke="#d4af37" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- Festive Mug -->
+  <path d="M62 126h116v46c0 22-18 38-58 38s-58-16-58-38v-46z" fill="#fdf7ef" stroke="#d4af37" stroke-width="3"/>
+  <!-- Pink Bone on Mug -->
+  <g fill="#e88d9d">
+    <rect x="103" y="162" width="34" height="12" rx="5"/>
+    <circle cx="102" cy="161" r="6"/>
+    <circle cx="102" cy="175" r="6"/>
+    <circle cx="138" cy="161" r="6"/>
+    <circle cx="138" cy="175" r="6"/>
+  </g>
+  <!-- Marshmallows -->
+  <rect x="74" y="117" width="16" height="12" rx="4" fill="#fff" stroke="#e9dac7" stroke-width="2"/>
+  <rect x="148" y="117" width="16" height="12" rx="4" fill="#fff" stroke="#e9dac7" stroke-width="2"/>
+</svg>
