@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" rx="24" fill="#3b2633"/>
+  <circle cx="120" cy="120" r="94" fill="#503245"/>
+  <!-- Snowflakes -->
+  <path d="M46 42v16M38 50h16M40 44l12 12M52 44L40 56" stroke="#fdf7ef" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <path d="M192 52v14M185 59h14" stroke="#f4c2c2" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <!-- Gray Tabby Cat -->
+  <ellipse cx="120" cy="172" rx="46" ry="38" fill="#9ea3ad" stroke="#575d68" stroke-width="2.5"/>
+  <path d="M78 104L70 60l30 18" fill="#9ea3ad" stroke="#575d68" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M81 97l-5-24 17 10" fill="#f4c2c2"/>
+  <path d="M162 104l8-44-30 18" fill="#9ea3ad" stroke="#575d68" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M159 97l5-24-17 10" fill="#f4c2c2"/>
+  <circle cx="120" cy="108" r="40" fill="#9ea3ad" stroke="#575d68" stroke-width="2.5"/>
+  <!-- Tabby stripes -->
+  <path d="M111 72v12M120 70v16M129 72v12M85 104h10M145 104h10" stroke="#575d68" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- White muzzle -->
+  <ellipse cx="120" cy="122" rx="20" ry="14" fill="#fdf7ef"/>
+  <!-- Green cozy eyes -->
+  <circle cx="103" cy="104" r="5.5" fill="#4f9b73"/>
+  <circle cx="137" cy="104" r="5.5" fill="#4f9b73"/>
+  <circle cx="103" cy="104" r="2.8" fill="#1d2822"/>
+  <circle cx="137" cy="104" r="2.8" fill="#1d2822"/>
+  <circle cx="104.5" cy="102.5" r="1.4" fill="#fff"/>
+  <circle cx="138.5" cy="102.5" r="1.4" fill="#fff"/>
+  <path d="M116 116h8l-4 4.5-4-4.5z" fill="#e88d9d"/>
+  <path d="M113 124c2 2.2 5 2.2 7 0 2 2.2 5 2.2 7 0" stroke="#575d68" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- Soft Pink Winter Scarf -->
+  <path d="M76 138c14 14 74 14 88 0 4 10 2 20-8 23-20 6-52 6-72 0-10-3-12-13-8-23z" fill="#e88d9d" stroke="#872637" stroke-width="2.5"/>
+  <path d="M134 152l14 34-18 5-12-36z" fill="#f4c2c2" stroke="#872637" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M90 148c18 6 42 6 60 0" stroke="#fdf7ef" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+</svg>

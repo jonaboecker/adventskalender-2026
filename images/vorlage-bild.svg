@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" rx="20" fill="#fdf7ef"/>
+  <rect x="12" y="12" width="376" height="256" rx="14" fill="none" stroke="#d4af37" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <!-- Cozy Cat Silhouette Placeholder -->
+  <circle cx="200" cy="126" r="68" fill="#fdf0f2" stroke="#f4c2c2" stroke-width="2.5"/>
+  <path d="M166 112L158 72l30 20" fill="#ffffff" stroke="#872637" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M169 105l-4-20 16 10" fill="#f4c2c2"/>
+  <path d="M234 112l8-40-30 20" fill="#ffffff" stroke="#872637" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M231 105l4-20-16 10" fill="#f4c2c2"/>
+  <circle cx="200" cy="122" r="36" fill="#ffffff" stroke="#872637" stroke-width="2.5"/>
+  <circle cx="187" cy="118" r="4" fill="#2b1d1d"/>
+  <circle cx="213" cy="118" r="4" fill="#2b1d1d"/>
+  <path d="M196 125h8l-4 4.5-4-4.5z" fill="#e88d9d"/>
+  <path d="M192 133c2.5 2.5 5.5 2.5 8 0 2.5 2.5 5.5 2.5 8 0" stroke="#5c4344" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <text x="200" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#6e1d2b">
+    Platzhalterbild — eigenes Foto in images/ ablegen
+  </text>
+</svg>

@@ -1,0 +1,340 @@
+{
+  "accessKey": "miauw2026",
+  "defaultGreeting": "Schön, dass du da bist, mein Lieblingsmensch! Schnapp dir etwas Warmes zu trinken und such das passende Türchen.",
+  "dailyGreetings": {
+    "2026-12-01": "Endlich Dezember! 🎄 Heute öffnet sich das allererste Türchen – ganz viel Spaß beim Rätseln und Schnurren.",
+    "2026-12-02": "Tag 2 im Winterwunderland! 🐾 Heute musst du ganz genau hinsehen – ein kleines Katzenrätsel wartet auf dich.",
+    "2026-12-03": "Draußen kalt, drinnen gemütlich! ☕ Überleg gut bei Türchen 3 – bei falscher Wahl schmollt die Katze kurz.",
+    "2026-12-04": "Schon der 4. Dezember! 🐱 Heute ist dein Bauchgefühl gefragt – schieb den Katzenkopf an die richtige Stelle.",
+    "2026-12-05": "Freitagsvorfreude vor Nikolaus! 📸 Heute gibt es eine kleine Real-Life-Mission nur für dich.",
+    "2026-12-06": "Happy Nikolaus! 🎅🐾 Heute wartet ein besonderes Katzen-Memory mit zweistufigem Geheimcode auf dich!",
+    "2026-12-12": "Halbzeit bis Heiligabend! ✨ Mach’s dir gemütlich und schnapp dir dein heutiges Rätsel.",
+    "2026-12-24": "Heiligabend! 🎁✨ Alles Liebe zu Weihnachten – heute wartet das 24. und letzte Türchen auf dich!"
+  },
+  "wrongAnswerMessages": [
+    "Miau... knapp daneben! Versuch’s nochmal.",
+    "Die Katze legt den Kopf schief und schnurrt skeptisch. Das war’s noch nicht!",
+    "Pfoten weg von der falschen Antwort – noch ein Versuch, bitte!",
+    "Fauch-Alarm! Na gut, nur ein kleines Miauen. Rate nochmal!",
+    "Das Kätzchen hat deine Antwort leider vom Tisch geschubst. Probier’s erneut!",
+    "Fast! Nur noch ein Schnurrhaar davon entfernt – denk nochmal kurz nach.",
+    "Ohje, da hat wohl jemand zu viel Katzenminze genascht. Neuer Versuch!",
+    "Miep! Falsch abgebogen im Winterwunderland. Nochmal!",
+    "Zwei Katzenaugen schauen dich erwartungsvoll an... das geht noch besser!",
+    "Kalt, ganz kalt – hol dir lieber eine Decke und rate gleich nochmal!"
+  ],
+  "doors": [
+    {
+      "day": 1,
+      "type": "text",
+      "question": "Welches Heißgetränk darf an einem gemütlichen Wintermorgen (fast) nie fehlen? ☕✨\n(Tipp: Macht wach und riecht himmlisch)",
+      "acceptedAnswers": [
+        "Kaffee",
+        "Ein Kaffee",
+        "Cappuccino",
+        "Espresso"
+      ],
+      "solutionText": "Päckchen Nr. 1 wartet im Schrank ganz oben! 🎁\n(Oder Code für dein erstes Schloss: 1201)"
+    },
+    {
+      "day": 2,
+      "type": "image",
+      "imagePath": "images/tag2-zoom.svg",
+      "question": "Ganz genau hinschauen! Was hat sich hier im super-nahen Winter-Zoom versteckt? 🔍🐾",
+      "acceptedAnswers": [
+        "Katze",
+        "Katzennase",
+        "Schnurrhaare",
+        "Kater",
+        "Samtpfote"
+      ],
+      "solutionText": "Richtig erkannt! Dein Päckchen liegt heute versteckt beim Lieblingsschal. 🧣🎁"
+    },
+    {
+      "day": 3,
+      "type": "multiple_choice",
+      "question": "Wie viele Stunden verbringt eine glückliche Hauskatze durchschnittlich pro Tag mit Schlafen & Dösen? 😴🐱",
+      "options": [
+        "Etwa 6 bis 8 Stunden",
+        "Etwa 12 bis 16 Stunden",
+        "Etwa 20 bis 22 Stunden",
+        "Katzen schlafen nie, sie planen nur!"
+      ],
+      "correctIndex": 1,
+      "solutionText": "Genau! 12 bis 16 Stunden sind reine Profi-Qualität. Dein Päckchen trägt heute ein rosa Schleifchen! 🎀"
+    },
+    {
+      "day": 4,
+      "type": "slider",
+      "question": "Was schätzt du: Wie hoch kann eine Katze aus dem Stand ungefähr springen (in cm)? 🐾📏",
+      "min": 50,
+      "max": 300,
+      "step": 10,
+      "unit": "cm",
+      "targetValue": 180,
+      "tolerance": 30,
+      "solutionText": "Volltreffer (ca. 150–210 cm)! Dein heutiger Päckchen-Code lautet: 4815 🔐"
+    },
+    {
+      "day": 5,
+      "type": "challenge",
+      "question": "Real-Life-Challenge! 📸☕\nSchick mir ein gemütliches Selfie mit deiner Lieblingstasse (oder einer Mieze) – danach verrate ich dir das geheime Codewort!\n(Demo-Codewort: SCHNURRHAAR)",
+      "acceptedAnswers": [
+        "SCHNURRHAAR"
+      ],
+      "solutionText": "Mission erfüllt! Dein Päckchen Nr. 5 versteckt sich heute unter dem Sofakissen. 🛋️🎁"
+    },
+    {
+      "day": 6,
+      "type": "memory",
+      "question": "Nikolaus-Memory! 🎅🐾\nFinde alle 6 Katzen-Pärchen. Danach verschwinden die Bilder und enthüllen den 6-stelligen Geheimcode!",
+      "pairs": [
+        {
+          "imagePath": "images/mem1.svg",
+          "positionLabel": "Stelle 1",
+          "valueLabel": "7"
+        },
+        {
+          "imagePath": "images/mem2.svg",
+          "positionLabel": "Stelle 2",
+          "valueLabel": "4"
+        },
+        {
+          "imagePath": "images/mem3.svg",
+          "positionLabel": "Stelle 3",
+          "valueLabel": "1"
+        },
+        {
+          "imagePath": "images/mem4.svg",
+          "positionLabel": "Stelle 4",
+          "valueLabel": "2"
+        },
+        {
+          "imagePath": "images/mem5.svg",
+          "positionLabel": "Stelle 5",
+          "valueLabel": "9"
+        },
+        {
+          "imagePath": "images/mem6.svg",
+          "positionLabel": "Stelle 6",
+          "valueLabel": "0"
+        }
+      ],
+      "acceptedAnswers": [
+        "741290"
+      ],
+      "solutionText": "Nikolaus-Code geknackt! 🎅🎁 Schau in deinen geputzten Winterstiefel – dort wartet Päckchen Nr. 6!"
+    },
+    {
+      "day": 7,
+      "type": "text",
+      "question": "[Vorlage Tag 7] 🎶 Songtext-Lücke oder Insider-Frage hier eintragen.\n(Beispiel-Antwort: Winter)",
+      "acceptedAnswers": [
+        "Winter"
+      ],
+      "solutionText": "[Vorlage Lösung Tag 7] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 8,
+      "type": "multiple_choice",
+      "question": "[Vorlage Tag 8] Multiple-Choice-Frage hier eintragen?",
+      "options": [
+        "Antwortmöglichkeit A",
+        "Richtige Antwort B",
+        "Antwortmöglichkeit C"
+      ],
+      "correctIndex": 1,
+      "solutionText": "[Vorlage Lösung Tag 8] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 9,
+      "type": "slider",
+      "question": "[Vorlage Tag 9] Schätzfrage hier eintragen (Zielwert: 25, Toleranz: 5)?",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "Minuten",
+      "targetValue": 25,
+      "tolerance": 5,
+      "solutionText": "[Vorlage Lösung Tag 9] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 10,
+      "type": "image",
+      "imagePath": "images/vorlage-bild.svg",
+      "question": "[Vorlage Tag 10] Eigenes Foto in images/ ablegen, Pfad anpassen & Frage stellen.\n(Beispiel-Antwort: Katze)",
+      "acceptedAnswers": [
+        "Katze"
+      ],
+      "solutionText": "[Vorlage Lösung Tag 10] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 11,
+      "type": "challenge",
+      "question": "[Vorlage Tag 11] Kleine Real-Life-Aufgabe hier eintragen.\n(Beispiel-Codewort: MIAU11)",
+      "acceptedAnswers": [
+        "MIAU11"
+      ],
+      "solutionText": "[Vorlage Lösung Tag 11] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 12,
+      "type": "text",
+      "question": "[Vorlage Tag 12] Emoji-Rätsel Beispiel: 🐱 + 🎄 = ?\n(Beispiel-Antwort: Weihnachtskatze)",
+      "acceptedAnswers": [
+        "Weihnachtskatze",
+        "Katze"
+      ],
+      "solutionText": "[Vorlage Lösung Tag 12] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 13,
+      "type": "multiple_choice",
+      "question": "[Vorlage Tag 13] Multiple-Choice-Frage mit bis zu 6 Optionen möglich?",
+      "options": [
+        "Option 1",
+        "Option 2",
+        "Richtige Option 3",
+        "Option 4"
+      ],
+      "correctIndex": 2,
+      "solutionText": "[Vorlage Lösung Tag 13] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 14,
+      "type": "slider",
+      "question": "[Vorlage Tag 14] Schätzfrage hier eintragen (Zielwert: 100)?",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "km",
+      "targetValue": 100,
+      "tolerance": 15,
+      "solutionText": "[Vorlage Lösung Tag 14] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 15,
+      "type": "image",
+      "imagePath": "images/vorlage-bild.svg",
+      "question": "[Vorlage Tag 15] Bilderrätsel-Frage hier eintragen.\n(Beispiel-Antwort: Katze)",
+      "acceptedAnswers": [
+        "Katze"
+      ],
+      "solutionText": "[Vorlage Lösung Tag 15] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 16,
+      "type": "text",
+      "question": "[Vorlage Tag 16] Insider-Frage hier eintragen.\n(Beispiel-Antwort: Kakao)",
+      "acceptedAnswers": [
+        "Kakao"
+      ],
+      "solutionText": "[Vorlage Lösung Tag 16] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 17,
+      "type": "challenge",
+      "question": "[Vorlage Tag 17] Real-Life-Challenge hier eintragen.\n(Beispiel-Codewort: PFOTE17)",
+      "acceptedAnswers": [
+        "PFOTE17"
+      ],
+      "solutionText": "[Vorlage Lösung Tag 17] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 18,
+      "type": "multiple_choice",
+      "question": "[Vorlage Tag 18] Multiple-Choice-Frage hier eintragen?",
+      "options": [
+        "Richtige Antwort A",
+        "Antwort B",
+        "Antwort C"
+      ],
+      "correctIndex": 0,
+      "solutionText": "[Vorlage Lösung Tag 18] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 19,
+      "type": "slider",
+      "question": "[Vorlage Tag 19] Schätzfrage hier eintragen (Zielwert: 12)?",
+      "min": 1,
+      "max": 24,
+      "step": 1,
+      "unit": "Stück",
+      "targetValue": 12,
+      "tolerance": 2,
+      "solutionText": "[Vorlage Lösung Tag 19] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 20,
+      "type": "text",
+      "question": "[Vorlage Tag 20] Persönliche Rätselfrage hier eintragen.\n(Beispiel-Antwort: Schnee)",
+      "acceptedAnswers": [
+        "Schnee"
+      ],
+      "solutionText": "[Vorlage Lösung Tag 20] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 21,
+      "type": "image",
+      "imagePath": "images/vorlage-bild.svg",
+      "question": "[Vorlage Tag 21] Foto-Zoom oder Erinnerungsbild hier einfügen.\n(Beispiel-Antwort: Katze)",
+      "acceptedAnswers": [
+        "Katze"
+      ],
+      "solutionText": "[Vorlage Lösung Tag 21] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 22,
+      "type": "multiple_choice",
+      "question": "[Vorlage Tag 22] Multiple-Choice-Frage kurz vor Weihnachten?",
+      "options": [
+        "Antwort A",
+        "Antwort B",
+        "Antwort C",
+        "Richtige Antwort D"
+      ],
+      "correctIndex": 3,
+      "solutionText": "[Vorlage Lösung Tag 22] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 23,
+      "type": "challenge",
+      "question": "[Vorlage Tag 23] Vorfreude-Challenge hier eintragen.\n(Beispiel-Codewort: GLÖCKCHEN)",
+      "acceptedAnswers": [
+        "GLÖCKCHEN"
+      ],
+      "solutionText": "[Vorlage Lösung Tag 23] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+    },
+    {
+      "day": 24,
+      "type": "memory",
+      "question": "[Vorlage Tag 24] Großes Weihnachts-Memory! 🎄🎁\nFinde alle Pärchen und knacke den finalen Code (Beispiel-Code: 2412).",
+      "pairs": [
+        {
+          "imagePath": "images/mem1.svg",
+          "positionLabel": "Stelle 1",
+          "valueLabel": "2"
+        },
+        {
+          "imagePath": "images/mem2.svg",
+          "positionLabel": "Stelle 2",
+          "valueLabel": "4"
+        },
+        {
+          "imagePath": "images/mem5.svg",
+          "positionLabel": "Stelle 3",
+          "valueLabel": "1"
+        },
+        {
+          "imagePath": "images/mem6.svg",
+          "positionLabel": "Stelle 4",
+          "valueLabel": "2"
+        }
+      ],
+      "acceptedAnswers": [
+        "2412"
+      ],
+      "solutionText": "[Vorlage Lösung Tag 24] Frohe Weihnachten! 🎄✨ Hier steht die Auflösung für dein großes 24. Päckchen!"
+    }
+  ]
+}

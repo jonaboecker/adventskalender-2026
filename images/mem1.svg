@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <!-- Background -->
+  <rect width="240" height="240" rx="24" fill="#173b2a"/>
+  <circle cx="120" cy="120" r="95" fill="#204e38"/>
+  <!-- Snowflakes -->
+  <circle cx="42" cy="48" r="3" fill="#fdf7ef" opacity="0.7"/>
+  <circle cx="195" cy="54" r="2.5" fill="#f4c2c2" opacity="0.8"/>
+  <circle cx="52" cy="180" r="2.5" fill="#ecd078" opacity="0.7"/>
+  <circle cx="192" cy="172" r="3" fill="#fdf7ef" opacity="0.7"/>
+  <!-- Ginger cat inside mug -->
+  <path d="M78 106L68 64l30 18" fill="#e5955d" stroke="#7c421d" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M81 99l-6-24 19 11" fill="#f4c2c2"/>
+  <path d="M162 106l10-42-30 18" fill="#e5955d" stroke="#7c421d" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M159 99l6-24-19 11" fill="#f4c2c2"/>
+  <circle cx="120" cy="108" r="40" fill="#e5955d" stroke="#7c421d" stroke-width="3"/>
+  <!-- Cute stripes -->
+  <path d="M113 72v12M120 70v16M127 72v12" stroke="#b56531" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Eyes & cheeks -->
+  <circle cx="104" cy="105" r="4.5" fill="#2b1d1d"/>
+  <circle cx="136" cy="105" r="4.5" fill="#2b1d1d"/>
+  <circle cx="105.5" cy="103.5" r="1.5" fill="#fff"/>
+  <circle cx="137.5" cy="103.5" r="1.5" fill="#fff"/>
+  <ellipse cx="94" cy="115" rx="6" ry="3.5" fill="#f4c2c2" opacity="0.8"/>
+  <ellipse cx="146" cy="115" rx="6" ry="3.5" fill="#f4c2c2" opacity="0.8"/>
+  <path d="M116 113h8l-4 4.5-4-4.5z" fill="#e88d9d"/>
+  <path d="M112 121c2.5 2.5 5.5 2.5 8 0 2.5 2.5 5.5 2.5 8 0" stroke="#5c3620" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <!-- Mug handle -->
+  <path d="M174 140c22 0 24 38 0 38" stroke="#fdf7ef" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M174 140c22 0 24 38 0 38" stroke="#d4af37" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- Festive Mug -->
+  <path d="M62 126h116v46c0 22-18 38-58 38s-58-16-58-38v-46z" fill="#fdf7ef" stroke="#d4af37" stroke-width="3"/>
+  <!-- Pink heart on mug -->
+  <path d="M120 183s-16-10-16-20c0-6 4.8-10 10-10 3.2 0 5.2 1.6 6 3.5.8-1.9 2.8-3.5 6-3.5 5.2 0 10 4 10 10 0 10-16 20-16 20z" fill="#e88d9d"/>
+  <!-- Marshmallows -->
+  <rect x="74" y="117" width="16" height="12" rx="4" fill="#fff" stroke="#e9dac7" stroke-width="2"/>
+  <rect x="148" y="117" width="16" height="12" rx="4" fill="#fff" stroke="#e9dac7" stroke-width="2"/>
+</svg>

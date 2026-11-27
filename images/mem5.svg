@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" rx="24" fill="#193442"/>
+  <circle cx="120" cy="120" r="94" fill="#234759"/>
+  <!-- Gift Box -->
+  <rect x="58" y="128" width="124" height="76" rx="10" fill="#872637" stroke="#ecd078" stroke-width="3"/>
+  <rect x="108" y="128" width="24" height="76" fill="#f4c2c2"/>
+  <!-- Box Lid tilted behind cat -->
+  <rect x="46" y="114" width="148" height="20" rx="6" fill="#a22f43" stroke="#ecd078" stroke-width="2.5"/>
+  <rect x="108" y="114" width="24" height="20" fill="#e88d9d"/>
+  <!-- Siamese Cat peeking out -->
+  <path d="M84 96L74 52l30 18" fill="#5c4239" stroke="#3b2822" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M87 89l-5-22 17 10" fill="#f4c2c2"/>
+  <path d="M156 96l10-44-30 18" fill="#5c4239" stroke="#3b2822" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M153 89l5-22-17 10" fill="#f4c2c2"/>
+  <circle cx="120" cy="96" r="36" fill="#f5e6d3" stroke="#b59e8c" stroke-width="2.5"/>
+  <!-- Siamese chocolate mask -->
+  <ellipse cx="120" cy="100" rx="24" ry="18" fill="#6d4c41"/>
+  <!-- Bright sky-blue eyes -->
+  <circle cx="107" cy="96" r="5" fill="#7ec8f2"/>
+  <circle cx="133" cy="96" r="5" fill="#7ec8f2"/>
+  <circle cx="107" cy="96" r="2.4" fill="#1a2630"/>
+  <circle cx="133" cy="96" r="2.4" fill="#1a2630"/>
+  <circle cx="108.3" cy="94.5" r="1.3" fill="#fff"/>
+  <circle cx="134.3" cy="94.5" r="1.3" fill="#fff"/>
+  <path d="M116 104h8l-4 4-4-4z" fill="#e88d9d"/>
+  <!-- Little paws resting on lid -->
+  <ellipse cx="90" cy="122" rx="11" ry="8" fill="#6d4c41" stroke="#3b2822" stroke-width="2"/>
+  <ellipse cx="150" cy="122" rx="11" ry="8" fill="#6d4c41" stroke="#3b2822" stroke-width="2"/>
+  <!-- Sparkles -->
+  <path d="M46 66l2 5 5 1-3.5 3.5.8 5-4.3-2.5-4.3 2.5.8-5-3.5-3.5 5-1 2-5z" fill="#ecd078"/>
+  <path d="M192 64l2 4.5 4.5.8-3.2 3.2.8 4.5-4.1-2.2-4.1 2.2.8-4.5-3.2-3.2 4.5-.8 2-4.5z" fill="#f4c2c2"/>
+</svg>

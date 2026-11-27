@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" rx="24" fill="#4f121d"/>
+  <circle cx="120" cy="124" r="92" fill="#6e1d2b"/>
+  <!-- Stars -->
+  <path d="M44 50l3 7 7 1-5 5 1 7-6-3.5L38 70l1-7-5-5 7-1 3-7z" fill="#ecd078"/>
+  <path d="M196 58l2.5 5.5 6 .8-4.2 4.2 1 6-5.3-3-5.3 3 1-6-4.2-4.2 6-.8 2.5-5.5z" fill="#ecd078"/>
+  <!-- Tuxedo Cat Body -->
+  <ellipse cx="120" cy="176" rx="46" ry="38" fill="#2c2a32"/>
+  <path d="M102 150c12 18 24 18 36 0l6 46H96l6-46z" fill="#fdf7ef"/>
+  <!-- Pink Bowtie -->
+  <path d="M120 152l-16-8v16l16-8zm0 0l16-8v16l-16-8z" fill="#e88d9d" stroke="#fdf7ef" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="120" cy="152" r="4" fill="#f4c2c2"/>
+  <!-- Head -->
+  <path d="M78 106L70 62l30 18" fill="#2c2a32" stroke="#18161d" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M81 98l-5-24 18 11" fill="#f4c2c2"/>
+  <path d="M162 106l8-44-30 18" fill="#2c2a32" stroke="#18161d" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M159 98l5-24-18 11" fill="#f4c2c2"/>
+  <circle cx="120" cy="112" r="42" fill="#2c2a32"/>
+  <!-- White tuxedo face blaze -->
+  <path d="M120 92c-10 18-30 22-30 40 0 12 14 22 30 22s30-10 30-22c0-18-20-22-30-40z" fill="#fdf7ef"/>
+  <!-- Santa Hat -->
+  <path d="M86 80c8-32 42-44 68-28-8 10-12 20-12 28H86z" fill="#b8293d" stroke="#ecd078" stroke-width="2"/>
+  <circle cx="160" cy="54" r="9" fill="#fdf7ef"/>
+  <rect x="82" y="74" width="66" height="14" rx="7" fill="#fdf7ef"/>
+  <!-- Golden Eyes -->
+  <circle cx="101" cy="111" r="6" fill="#ecd078"/>
+  <circle cx="139" cy="111" r="6" fill="#ecd078"/>
+  <circle cx="101" cy="111" r="3" fill="#18161d"/>
+  <circle cx="139" cy="111" r="3" fill="#18161d"/>
+  <circle cx="102.5" cy="109.5" r="1.2" fill="#fff"/>
+  <circle cx="140.5" cy="109.5" r="1.2" fill="#fff"/>
+  <!-- Nose & Smile -->
+  <path d="M115 123h10l-5 5.5-5-5.5z" fill="#e88d9d"/>
+  <path d="M111 132c2.5 3 6 3 9 0 3 3 6.5 3 9 0" stroke="#5c4344" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+</svg>

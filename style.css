@@ -1,0 +1,1302 @@
+/* ==========================================================================
+   Blödianes Adventskalender 2026 — Mobile-First Winter & Cat Theme
+   Optimized for iPhone 11 (375px–414px) & centered 430px frame on desktop
+   ========================================================================== */
+
+:root {
+  --pine-darkest: #0b1d14;
+  --pine-deep: #133123;
+  --pine-mid: #1c4632;
+  --pine-light: #275c43;
+
+  --cream: #fdf7ef;
+  --cream-soft: #f6ecdf;
+  --cream-muted: #e9dac7;
+  --ink: #2b1d1d;
+  --ink-soft: #5c4344;
+
+  --burgundy: #6e1d2b;
+  --burgundy-light: #872637;
+  --burgundy-dark: #4f121d;
+
+  --gold: #d4af37;
+  --gold-bright: #ecd078;
+  --gold-soft: rgba(212, 175, 55, 0.25);
+
+  --pink: #e88d9d;
+  --pink-light: #f4c2c2;
+  --pink-pale: #fdf0f2;
+  --pink-deep: #c96678;
+
+  --error: #b8293d;
+  --error-bg: #fdecef;
+  --success: #1f6643;
+  --success-bg: #ecf7f1;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+
+  --shadow-card: 0 10px 26px rgba(9, 24, 16, 0.28);
+  --shadow-tile: 0 4px 10px rgba(7, 19, 13, 0.35);
+
+  --font-serif: 'Georgia', 'Palatino Linotype', 'Book Antiqua', serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  font-family: var(--font-sans);
+  color: var(--cream);
+  background:
+    radial-gradient(circle at 20% 10%, rgba(232, 141, 157, 0.12), transparent 40%),
+    radial-gradient(circle at 85% 20%, rgba(212, 175, 55, 0.10), transparent 45%),
+    linear-gradient(175deg, var(--pine-darkest) 0%, #0e251a 100%);
+  line-height: 1.5;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================================================
+   Background Snowfall & Confetti Layers
+   ========================================================================== */
+
+.snowfall {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.snowflake {
+  position: absolute;
+  top: -12px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 250, 244, 0.92) 0%, rgba(255, 250, 244, 0.15) 75%, transparent 100%);
+  will-change: transform;
+  animation: snowfall-fall linear infinite;
+}
+
+@keyframes snowfall-fall {
+  0% {
+    transform: translate3d(0, -16px, 0);
+  }
+  50% {
+    transform: translate3d(var(--drift, 18px), 52vh, 0);
+  }
+  100% {
+    transform: translate3d(calc(var(--drift, 18px) * -0.6), 106vh, 0);
+  }
+}
+
+.confetti-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 50;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowflake {
+    animation: none;
+    opacity: 0.25;
+  }
+}
+
+/* ==========================================================================
+   Mobile Shell & Safe Area Framing
+   ========================================================================== */
+
+.app-shell {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 430px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  background:
+    radial-gradient(ellipse at top center, rgba(244, 194, 194, 0.12) 0%, transparent 55%),
+    radial-gradient(ellipse at bottom right, rgba(212, 175, 55, 0.10) 0%, transparent 50%),
+    linear-gradient(180deg, var(--pine-deep) 0%, #173b2a 55%, #112c1f 100%);
+  padding-top: max(18px, env(safe-area-inset-top));
+  padding-bottom: max(28px, env(safe-area-inset-bottom));
+  padding-left: max(16px, env(safe-area-inset-left));
+  padding-right: max(16px, env(safe-area-inset-right));
+}
+
+@media (min-width: 431px) {
+  body {
+    padding: 16px 0;
+  }
+
+  .app-shell {
+    min-height: calc(100dvh - 32px);
+    border-radius: 28px;
+    border: 1px solid rgba(212, 175, 55, 0.28);
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+    padding-top: 22px;
+    padding-bottom: 28px;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+}
+
+.app-main {
+  width: 100%;
+}
+
+/* Loading State */
+.loading-state {
+  min-height: 60dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--cream-muted);
+  font-size: 0.95rem;
+}
+
+.loading-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--pink);
+  animation: pulse-soft 1.2s ease-in-out infinite;
+}
+
+@keyframes pulse-soft {
+  0%, 100% {
+    transform: scale(0.85);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+
+/* ==========================================================================
+   Shared Components: Buttons, Cards, Inputs
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  min-width: 44px;
+  padding: 12px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  text-decoration: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.14s ease, background-color 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.btn:disabled {
+  opacity: 0.52;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  width: 100%;
+  background: linear-gradient(135deg, var(--pink) 0%, var(--pink-deep) 100%);
+  color: #fffaf8;
+  border-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 6px 16px rgba(173, 72, 93, 0.35);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #ed9aa9 0%, #cf7082 100%);
+}
+
+.btn-secondary {
+  background: rgba(253, 247, 239, 0.12);
+  color: var(--cream);
+  border-color: rgba(212, 175, 55, 0.38);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: rgba(253, 247, 239, 0.18);
+}
+
+.btn-gold {
+  width: 100%;
+  background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold) 100%);
+  color: #2c1e0f;
+  border-color: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 6px 16px rgba(180, 140, 30, 0.3);
+}
+
+.btn-back {
+  min-height: 44px;
+  padding: 10px 14px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  border-radius: 12px;
+  background: rgba(253, 247, 239, 0.12);
+  color: var(--cream);
+  border: 1px solid rgba(244, 194, 194, 0.35);
+}
+
+.btn-back-full {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.card {
+  background: var(--cream);
+  color: var(--ink);
+  border-radius: var(--radius-lg);
+  border: 1.5px solid rgba(212, 175, 55, 0.45);
+  box-shadow: var(--shadow-card);
+  padding: 20px 18px;
+}
+
+.text-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  font-family: var(--font-sans);
+  font-size: 16px; /* Prevents iOS Safari auto-zoom */
+  line-height: 1.3;
+  color: var(--ink);
+  background: #ffffff;
+  border: 2px solid var(--cream-muted);
+  border-radius: var(--radius-md);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.text-input:focus {
+  border-color: var(--pink-deep);
+  box-shadow: 0 0 0 3px rgba(232, 141, 157, 0.28);
+}
+
+.text-input::placeholder {
+  color: #9e8787;
+}
+
+/* Shake Animation */
+.is-shaking {
+  animation: shake-horizontal 0.45s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@keyframes shake-horizontal {
+  10%, 90% {
+    transform: translate3d(-2px, 0, 0);
+  }
+  20%, 80% {
+    transform: translate3d(5px, 0, 0);
+  }
+  30%, 50%, 70% {
+    transform: translate3d(-7px, 0, 0);
+  }
+  40%, 60% {
+    transform: translate3d(7px, 0, 0);
+  }
+}
+
+/* ==========================================================================
+   Access Denied & Error States (Neutral — reveals NO calendar details)
+   ========================================================================== */
+
+.gate-view {
+  min-height: 75dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 4px;
+}
+
+.gate-card {
+  width: 100%;
+  background: var(--cream);
+  color: var(--ink);
+  border-radius: var(--radius-lg);
+  border: 1.5px solid rgba(212, 175, 55, 0.4);
+  padding: 28px 22px;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+}
+
+.gate-icon {
+  width: 68px;
+  height: 68px;
+  margin: 0 auto 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--pink-pale);
+  border: 1px solid var(--pink-light);
+}
+
+.gate-card h1 {
+  margin: 0 0 10px;
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  color: var(--burgundy);
+}
+
+.gate-card p {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--ink-soft);
+}
+
+/* ==========================================================================
+   View 1: Startseite / 24er-Übersicht (grid)
+   ========================================================================== */
+
+.calendar-header {
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.header-cat-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.header-cat-svg {
+  width: 112px;
+  height: 58px;
+  display: block;
+}
+
+.calendar-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: 0.01em;
+  color: var(--cream);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.calendar-date-pill {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--pink-light);
+  background: rgba(110, 29, 43, 0.65);
+  border: 1px solid rgba(244, 194, 194, 0.32);
+}
+
+/* Compact Festive Greeting Box */
+.greeting-box {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding: 13px 14px;
+  background: linear-gradient(155deg, rgba(253, 247, 239, 0.97) 0%, rgba(246, 236, 223, 0.96) 100%);
+  color: var(--ink);
+  border-radius: var(--radius-md);
+  border: 1.5px solid rgba(212, 175, 55, 0.55);
+  box-shadow: 0 6px 18px rgba(8, 22, 15, 0.25);
+}
+
+.greeting-paw {
+  flex: 0 0 auto;
+  width: 24px;
+  height: 24px;
+  margin-top: 2px;
+}
+
+.greeting-text {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.42;
+  color: var(--ink);
+  overflow-wrap: break-word;
+  word-break: break-word;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* 24-Door Grid (4 columns x 6 rows on mobile) */
+.doors-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.door-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 1 / 1.06;
+  min-height: 70px;
+  min-width: 44px;
+  padding: 6px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-family: var(--font-serif);
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.14s ease, box-shadow 0.2s ease;
+  user-select: none;
+}
+
+.door-tile:active {
+  transform: scale(0.95);
+}
+
+/* Closed Door (Identical across past-unsolved, today-unsolved, and future!) */
+.door-tile--closed {
+  background:
+    radial-gradient(circle at 25% 20%, rgba(244, 194, 194, 0.14), transparent 55%),
+    linear-gradient(148deg, var(--burgundy-light) 0%, var(--burgundy) 55%, var(--burgundy-dark) 100%);
+  border: 1.5px solid rgba(212, 175, 55, 0.55);
+  box-shadow: var(--shadow-tile), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  color: var(--cream);
+}
+
+.door-tile--closed::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border-radius: 9px;
+  border: 1px dashed rgba(236, 208, 120, 0.42);
+  pointer-events: none;
+}
+
+.door-tile--closed .door-number {
+  position: relative;
+  z-index: 1;
+  font-size: 1.48rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--cream);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+.door-tile--closed .door-corner-dot {
+  position: absolute;
+  bottom: 9px;
+  right: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--pink-light);
+  opacity: 0.72;
+}
+
+/* Opened / Solved Door */
+.door-tile--opened {
+  background:
+    radial-gradient(circle at 60% 45%, rgba(244, 194, 194, 0.28), transparent 65%),
+    linear-gradient(155deg, #214e38 0%, #143324 100%);
+  border: 1.5px solid var(--gold);
+  box-shadow: inset 0 3px 10px rgba(7, 19, 13, 0.55), 0 3px 10px rgba(212, 175, 55, 0.2);
+  color: var(--cream);
+  overflow: hidden;
+}
+
+/* Simulated hinged open door flap on the left edge */
+.door-tile--opened::before {
+  content: '';
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  left: 3px;
+  width: 11px;
+  border-radius: 6px 2px 2px 6px;
+  background: linear-gradient(90deg, var(--burgundy-dark), var(--burgundy-light));
+  border-right: 1px solid rgba(236, 208, 120, 0.7);
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.35);
+}
+
+.door-opened-inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding-left: 8px;
+}
+
+.door-opened-paw {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.door-tile--opened .door-number {
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--gold-bright);
+  background: rgba(11, 29, 20, 0.6);
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(236, 208, 120, 0.4);
+}
+
+.door-opened-star {
+  position: absolute;
+  top: 6px;
+  right: 7px;
+  width: 12px;
+  height: 12px;
+}
+
+.grid-footer-note {
+  text-align: center;
+  font-size: 0.78rem;
+  color: rgba(253, 247, 239, 0.65);
+  margin: 4px 0 0;
+}
+
+/* ==========================================================================
+   View 2: Zukunfts-Fehlerseite (too-early)
+   ========================================================================== */
+
+.too-early-view {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 8px;
+}
+
+.too-early-card {
+  text-align: center;
+  padding: 26px 20px;
+}
+
+.too-early-illustration {
+  width: 170px;
+  height: 165px;
+  margin: 0 auto 12px;
+  display: block;
+}
+
+.too-early-badge {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--pink-pale);
+  color: var(--burgundy);
+  border: 1px solid var(--pink-light);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.too-early-title {
+  margin: 0 0 10px;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  color: var(--burgundy);
+  line-height: 1.3;
+}
+
+.too-early-text {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+.too-early-date-hint {
+  margin: 0 0 20px;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+
+/* ==========================================================================
+   View 3: Türchen-Detailseite (door-detail)
+   ========================================================================== */
+
+.detail-view {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.detail-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.door-title-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--burgundy-light), var(--burgundy));
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  color: var(--cream);
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Already Solved Banner & Direct Solution Toggle */
+.solved-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 16px;
+  background: linear-gradient(145deg, rgba(253, 247, 239, 0.98), rgba(244, 194, 194, 0.22));
+  background-color: var(--cream);
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--gold);
+  box-shadow: var(--shadow-card);
+  color: var(--ink);
+}
+
+.solved-banner-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.solved-banner-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  color: var(--success);
+  font-size: 0.96rem;
+}
+
+.solved-banner-label svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* Package Solution Box */
+.solution-box {
+  background: linear-gradient(160deg, #fffdf9 0%, #fdf0f2 100%);
+  color: var(--ink);
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--gold);
+  box-shadow: 0 12px 30px rgba(8, 22, 15, 0.35), 0 0 0 3px rgba(244, 194, 194, 0.25);
+  padding: 20px 18px;
+  text-align: center;
+  animation: pop-in 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.solution-box[hidden] {
+  display: none;
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.solution-cat-svg {
+  width: 78px;
+  height: 74px;
+  margin: 0 auto 8px;
+  display: block;
+}
+
+.solution-title {
+  margin: 0 0 10px;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--burgundy);
+}
+
+.solution-content {
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  border: 1.5px dashed rgba(212, 175, 55, 0.75);
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ink);
+  white-space: pre-line;
+  overflow-wrap: break-word;
+}
+
+/* Puzzle Card */
+.puzzle-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#puzzle-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.puzzle-type-badge {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: var(--pink-pale);
+  color: var(--burgundy);
+  border: 1px solid var(--pink-light);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.puzzle-question {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ink);
+  white-space: pre-line;
+  overflow-wrap: break-word;
+}
+
+.puzzle-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Wrong Answer Cheeky Feedback */
+.feedback-bubble {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: var(--error-bg);
+  border: 1px solid rgba(201, 102, 120, 0.45);
+  color: var(--burgundy);
+  font-size: 0.93rem;
+  font-weight: 500;
+  line-height: 1.42;
+  animation: fade-slide 0.25s ease both;
+}
+
+.feedback-bubble[hidden] {
+  display: none;
+}
+
+.feedback-cat-icon {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+@keyframes fade-slide {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================================================
+   Puzzle Format 2: Image (Bilderrätsel)
+   ========================================================================== */
+
+.puzzle-image-frame {
+  width: 100%;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 2px solid rgba(212, 175, 55, 0.45);
+  background: var(--cream-soft);
+}
+
+.puzzle-image {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  background: #fdf9f4;
+}
+
+/* ==========================================================================
+   Puzzle Format 3: Multiple Choice & Cooldown Timer
+   ========================================================================== */
+
+.mc-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mc-option-btn {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 16px;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--cream-muted);
+  background: #ffffff;
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  font-weight: 500;
+  line-height: 1.35;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: border-color 0.16s ease, background-color 0.16s ease, transform 0.12s ease;
+}
+
+.mc-option-btn:hover:not(:disabled) {
+  border-color: var(--pink);
+  background: var(--pink-pale);
+}
+
+.mc-option-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.mc-option-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.mc-option-btn.is-wrong {
+  border-color: var(--error);
+  background: var(--error-bg);
+}
+
+.mc-option-btn.is-correct {
+  border-color: var(--success);
+  background: var(--success-bg);
+  color: var(--success);
+  font-weight: 700;
+}
+
+.mc-option-letter {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--pink-pale);
+  color: var(--burgundy);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.cooldown-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: #fff4e6;
+  border: 1.5px solid rgba(212, 175, 55, 0.7);
+  color: #6b4310;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.cooldown-box[hidden] {
+  display: none;
+}
+
+.cooldown-timer {
+  font-variant-numeric: tabular-nums;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--burgundy);
+  padding: 4px 10px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid rgba(110, 29, 43, 0.22);
+}
+
+/* ==========================================================================
+   Puzzle Format 4: Cat-Head Slider (Schätz-Slider)
+   ========================================================================== */
+
+.slider-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px 12px 10px;
+  border-radius: var(--radius-md);
+  background: var(--cream-soft);
+  border: 1px solid var(--cream-muted);
+}
+
+.slider-value-readout {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--burgundy);
+  font-variant-numeric: tabular-nums;
+}
+
+.slider-unit {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  margin-left: 4px;
+}
+
+.slider-track-container {
+  position: relative;
+  width: 100%;
+  height: 52px;
+  display: flex;
+  align-items: center;
+}
+
+.slider-track-bg {
+  position: absolute;
+  left: 22px;
+  right: 22px;
+  height: 10px;
+  border-radius: 999px;
+  background: #e1d0be;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.slider-track-fill {
+  height: 100%;
+  width: 50%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--pink-light), var(--pink-deep));
+}
+
+.slider-input {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 48px;
+  margin: 0;
+  background: transparent;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+.slider-input:focus {
+  outline: none;
+}
+
+/* Transparent 44x44 native hit target; inline SVG cat face sits cleanly underneath */
+.slider-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: transparent;
+  border: none;
+  cursor: grab;
+}
+
+.slider-input::-moz-range-thumb {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: transparent;
+  border: none;
+  cursor: grab;
+}
+
+.slider-cat-thumb {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 3;
+  transition: transform 0.1s ease;
+  filter: drop-shadow(0 3px 6px rgba(43, 29, 29, 0.28));
+}
+
+.slider-input:active + .slider-cat-thumb {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.slider-bounds {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  padding: 0 4px;
+}
+
+/* ==========================================================================
+   Puzzle Format 5: Challenge
+   ========================================================================== */
+
+.challenge-mission-box {
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #fdf0f2, #fcf6eb);
+  border: 1.5px dashed var(--pink-deep);
+}
+
+.challenge-hint {
+  margin: 8px 0 0;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+
+/* ==========================================================================
+   Puzzle Format 6: Memory Game & Two-Stage Code Reveal
+   ========================================================================== */
+
+.memory-status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.memory-reset-link {
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--cream-muted);
+  background: var(--cream-soft);
+  color: var(--burgundy);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.memory-grid--cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.memory-grid--cols-4 {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.memory-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1.1;
+  min-height: 76px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  perspective: 800px;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.memory-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.44s cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+.memory-card.is-flipped .memory-card-inner,
+.memory-card.is-matched .memory-card-inner,
+.memory-card.is-revealed .memory-card-inner {
+  transform: rotateY(180deg);
+}
+
+.memory-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 13px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.memory-face--back {
+  background:
+    radial-gradient(circle at center, rgba(244, 194, 194, 0.16), transparent 65%),
+    linear-gradient(145deg, var(--burgundy-light), var(--burgundy-dark));
+  border: 1.5px solid rgba(212, 175, 55, 0.65);
+  box-shadow: 0 4px 10px rgba(43, 29, 29, 0.2);
+}
+
+.memory-back-svg {
+  width: 52%;
+  height: 52%;
+  display: block;
+}
+
+.memory-face--front {
+  transform: rotateY(180deg);
+  background: #ffffff;
+  border: 2px solid var(--cream-muted);
+  box-shadow: 0 4px 10px rgba(43, 29, 29, 0.14);
+  padding: 4px;
+}
+
+.memory-card.is-matched .memory-face--front {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.25);
+}
+
+.memory-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 9px;
+  display: block;
+}
+
+/* Stage 2: Code-Card Transformation */
+.memory-card.is-revealed {
+  cursor: default;
+}
+
+.memory-face--code {
+  padding: 6px;
+  text-align: center;
+  border-width: 2.5px;
+  border-style: solid;
+  background: #fffdfb;
+  gap: 4px;
+}
+
+.memory-code-badge {
+  position: absolute;
+  top: 5px;
+  right: 6px;
+  width: 14px;
+  height: 14px;
+  opacity: 0.85;
+}
+
+.memory-code-position {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.2;
+  overflow-wrap: break-word;
+}
+
+.memory-code-value {
+  font-family: var(--font-serif);
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: var(--burgundy);
+  line-height: 1;
+}
+
+/* Pair accent palette for Stage 2 code cards (up to 8 cycling pairs) */
+.pair-theme-0 { border-color: #e88d9d; background: #fff5f7; }
+.pair-theme-1 { border-color: #d4af37; background: #fffcf0; }
+.pair-theme-2 { border-color: #2c7a57; background: #f2fbf6; }
+.pair-theme-3 { border-color: #8a4fff; background: #f8f4ff; }
+.pair-theme-4 { border-color: #d97742; background: #fff7f2; }
+.pair-theme-5 { border-color: #3a86b8; background: #f2f9fe; }
+.pair-theme-6 { border-color: #b5456c; background: #fdf3f7; }
+.pair-theme-7 { border-color: #5c7c2f; background: #f6faef; }
+
+.memory-code-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--cream-muted);
+  animation: pop-in 0.32s ease both;
+}
+
+.memory-code-stage[hidden] {
+  display: none;
+}
+
+.memory-code-hint {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--success);
+}
