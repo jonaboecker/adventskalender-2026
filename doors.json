@@ -67,15 +67,15 @@
     {
       "day": 3,
       "type": "multiple_choice",
-      "question": "Wie viele Stunden verbringt eine glückliche Hauskatze durchschnittlich pro Tag mit Schlafen & Dösen? 😴🐱",
+      "question": "Stell dir vor, eine böse (oder liebe?) Hexe verwandelt mich morgen in eine Katze, welches Verhalten würde ich mir aneignen? 😴🐱",
       "options": [
-        "Etwa 6 bis 8 Stunden",
-        "Etwa 12 bis 16 Stunden",
-        "Etwa 20 bis 22 Stunden",
-        "Katzen schlafen nie, sie planen nur!"
+        "18 Stunden am Tag schlafen und nur zum Essen aufstehen",
+        "Dich morgens um 5 Uhr wachmiauen, weil der Napf halb leer und trocken ist",
+        "Dir den ganzen Tag hinterherlaufen und mich kraulen lassen",
+        "Beleidigt unterm Sofa verschwinden, wenn mir was nicht passt"
       ],
-      "correctIndex": 1,
-      "solutionText": "Genau! 12 bis 16 Stunden sind reine Profi-Qualität.\nIch weiß, du willst dein Geschenk, wann war nochmal unser Jahrestag? 🎀"
+      "correctIndex": 2,
+      "solutionText": "Auch wenn 18 Stunden Schlaf verlockend klingen, liebe und nerve ich dich zu sehr.\nÄhh Wann war nochmal unser Jahrestag? 🎀"
     },
     {
       "day": 4,
@@ -297,14 +297,15 @@
     {
       "day": 18,
       "type": "multiple_choice",
-      "question": "[Vorlage Tag 18] Multiple-Choice-Frage hier eintragen?",
+      "question": "Wie viele Stunden verbringt eine glückliche Hauskatze durchschnittlich pro Tag mit Schlafen & Dösen? 😴🐱",
       "options": [
-        "Richtige Antwort A",
-        "Antwort B",
-        "Antwort C"
+        "Etwa 6 bis 8 Stunden",
+        "Etwa 12 bis 16 Stunden",
+        "Etwa 20 bis 22 Stunden",
+        "Katzen schlafen nie, sie planen nur!"
       ],
-      "correctIndex": 0,
-      "solutionText": "[Vorlage Lösung Tag 18] Beschreibung des Päckchens oder Zahlencode hier eintragen."
+      "correctIndex": 1,
+      "solutionText": "Genau! 12 bis 16 Stunden sind reine Profi-Qualität.\nLösung einfügen! 🎀"
     },
     {
       "day": 19,
