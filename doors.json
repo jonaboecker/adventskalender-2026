@@ -192,7 +192,7 @@
       "acceptedAnswers": [
         "MIAU11"
       ],
-      "solutionText": "Dein Lieblingstier?."
+      "solutionText": "Das sieht ja fast nach einer kleinen Weinflasche aus.\uD83C\uDF7E"
     },
     {
       "day": 12,
@@ -201,7 +201,7 @@
       "acceptedAnswers": [
         "Weihnachtskatze"
       ],
-      "solutionText": "Na was riecht denn hier so gut?"
+      "solutionText": "Fühl mal, ist da etwa was vom DM und eine Dose drin?.\nAchtung, es sind drei Sachen im Geschenk, nichts verlieren!"
     },
     {
       "day": 13,
@@ -243,7 +243,7 @@
       "acceptedAnswers": [
         "385194"
       ],
-      "solutionText": "Hat da Amazon was geliefert?"
+      "solutionText": "\uD83E\uDD68"
     },
     {
       "day": 14,
@@ -255,7 +255,7 @@
       "unit": "km",
       "targetValue": 100,
       "tolerance": 15,
-      "solutionText": "Das sieht ja fast nach einer kleinen Weinflasche aus.\uD83C\uDF7E"
+      "solutionText": "Dein Lieblingstier?."
     },
     {
       "day": 15,
@@ -282,7 +282,7 @@
         "Monsieur Gazelle",
         "Süßpups"
       ],
-      "solutionText": "Fühl mal, ist da etwa was vom DM und eine Dose drin?.\nAchtung, es sind drei Sachen im Geschenk, nichts verlieren!"
+      "solutionText": "Na was riecht denn hier so gut?"
     },
     {
       "day": 17,
@@ -291,7 +291,7 @@
       "acceptedAnswers": [
         "PFOTE17"
       ],
-      "solutionText": "\uD83E\uDD68"
+      "solutionText": "Hat da Amazon was geliefert?"
     },
     {
       "day": 18,
