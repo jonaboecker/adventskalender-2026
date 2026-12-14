@@ -92,7 +92,7 @@
     {
       "day": 5,
       "type": "challenge",
-      "question": "Real-Life-Challenge! 📸☕\nSchick mir ein aktuelles Selfie mit dir und einer Katze oder einem Hund (Samstagsspaziergang!) – danach verrate ich dir das geheime Codewort!",
+      "question": "Real-Life-Challenge! 📸☕\nSchick mir ein aktuelles Selfie mit dir und einer Katze oder einem Hund (Samstagsspaziergang?) – danach verrate ich dir das geheime Codewort!",
       "acceptedAnswers": [
         "SCHNURRHAAR"
       ],
@@ -248,13 +248,13 @@
     {
       "day": 14,
       "type": "slider",
-      "question": "[Vorlage Tag 14] Schätzfrage hier eintragen (Zielwert: 100)?",
+      "question": "Auf einer Scala von 1-10: wie dumm ist folgende Frage?/n Anna, wenn am 20. Jahrestag des 30. Jahrestages [keine Ahnung wie es weiter geht aber ist auch egal]?",
       "min": 0,
-      "max": 200,
-      "step": 5,
-      "unit": "km",
-      "targetValue": 100,
-      "tolerance": 15,
+      "max": 10,
+      "step": 1,
+      "unit": "Dummheit",
+      "targetValue": 10,
+      "tolerance": 0,
       "solutionText": "Dein Lieblingstier?."
     },
     {
@@ -287,7 +287,7 @@
     {
       "day": 17,
       "type": "challenge",
-      "question": "[Vorlage Tag 17] Real-Life-Challenge hier eintragen.\n(Beispiel-Codewort: PFOTE17)",
+      "question": "Real-Life-Challenge! 📸☕\nSchick mir dein Lieblingsselfie von uns beiden – danach verrate ich dir das geheime Codewort!",
       "acceptedAnswers": [
         "PFOTE17"
       ],
