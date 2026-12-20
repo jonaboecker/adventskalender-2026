@@ -321,9 +321,9 @@
     {
       "day": 20,
       "type": "text",
-      "question": "[Vorlage Tag 20] Persönliche Rätselfrage hier eintragen.\n(Beispiel-Antwort: Schnee)",
+      "question": "Ich sehe was, was du nicht siehst und das ist Pink",
       "acceptedAnswers": [
-        "Schnee"
+        "Vorhang"
       ],
       "solutionText": "Das heutige Päckchen wiegt exakt 456 Gram.⚖\uFE0F"
     },
