@@ -330,10 +330,10 @@
     {
       "day": 21,
       "type": "image",
-      "imagePath": "images/vorlage-bild.svg",
-      "question": "[Vorlage Tag 21] Foto-Zoom oder Erinnerungsbild hier einfügen.\n(Beispiel-Antwort: Katze)",
+      "imagePath": "images/Bruno.jpg",
+      "question": "Na wer ist denn da?",
       "acceptedAnswers": [
-        "Katze"
+        "Bruno"
       ],
       "solutionText": "Das ist ja heute eigentlich schon zu einfach...\uD83E\uDEF6"
     },
@@ -362,25 +362,25 @@
     {
       "day": 24,
       "type": "memory",
-      "question": "[Vorlage Tag 24] Großes Weihnachts-Memory! 🎄🎁\nFinde alle Pärchen und knacke den finalen Code (Beispiel-Code: 2412).",
+      "question": "Großes Weihnachts-Memory! 🎄🎁\nFinde alle Pärchen und knacke den finalen Code.",
       "pairs": [
         {
-          "imagePath": "images/mem1.svg",
+          "imagePath": "images/24-1.jpg",
           "positionLabel": "Stelle 1",
           "valueLabel": "2"
         },
         {
-          "imagePath": "images/mem2.svg",
+          "imagePath": "images/24-2.jpg",
           "positionLabel": "Stelle 2",
           "valueLabel": "4"
         },
         {
-          "imagePath": "images/mem5.svg",
+          "imagePath": "images/24-3.webp",
           "positionLabel": "Stelle 3",
           "valueLabel": "1"
         },
         {
-          "imagePath": "images/mem6.svg",
+          "imagePath": "images/24-4.jpg",
           "positionLabel": "Stelle 4",
           "valueLabel": "2"
         }
