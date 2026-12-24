@@ -330,7 +330,7 @@
     {
       "day": 21,
       "type": "image",
-      "imagePath": "images/Bruno.jpg",
+      "imagePath": "images/Bruno.png",
       "question": "Na wer ist denn da?",
       "acceptedAnswers": [
         "Bruno"
